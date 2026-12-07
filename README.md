@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-👨‍💻 I'm a Software Engineering student specialized in Full-Stack web development<br>🔭 I’m currently working on A11y Sentinel - an all-in-one WCAG (Web Content Accessibility Guidelines) solution<br>🌱 I’m currently learning AWS and DevOps<br>🏋️ Gym & Fitness enthusiast<br>
+👨‍💻 I'm a Software Engineer working on FinTech, backend and data projects<br>🌱 I’m currently learning AWS and DevOps<br>🏋️ Gym & Fitness enthusiast<br>
 
 
 ## 🌐 Socials:
